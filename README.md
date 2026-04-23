@@ -1,4 +1,4 @@
-# 🦅 Garuda - Gesture Detection & Injury Prediction System
+# 🦅 GarudaAI - Gesture Detection & Injury Prediction System
 
 > Built during a Hackathon | ML & Computer Vision powered application
 
